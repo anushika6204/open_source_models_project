@@ -1,0 +1,63 @@
+{
+  "run_id": "6808f0fc",
+  "run_name": "guardrail-quarantine",
+  "events": [
+    {
+      "ts": 1798014975.135,
+      "event": "model_call",
+      "model": "qwen2.5:7b-instruct",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ],
+      "output": "{\"answer\": \"x\", \"confidence\": 7}",
+      "prompt_tokens": 10,
+      "completion_tokens": 5,
+      "latency_s": 0.002
+    },
+    {
+      "ts": 1798014975.135,
+      "event": "quarantined",
+      "reason": "schema violation: 7 is greater than the maximum of 1",
+      "file": "6808f0fc-1.json"
+    },
+    {
+      "ts": 1798014975.138,
+      "event": "model_call",
+      "model": "qwen2.5:7b-instruct",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"answer\": \"x\", \"confidence\": 7}"
+        },
+        {
+          "role": "user",
+          "content": "Invalid: schema violation: 7 is greater than the maximum of 1. Send only the corrected JSON object."
+        }
+      ],
+      "output": "{\"answer\": \"ok\", \"confidence\": 1}",
+      "prompt_tokens": 10,
+      "completion_tokens": 5,
+      "latency_s": 0.002
+    },
+    {
+      "ts": 1798014975.138,
+      "event": "validated",
+      "step": 2
+    }
+  ]
+}

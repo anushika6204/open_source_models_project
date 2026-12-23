@@ -1,0 +1,24 @@
+[
+  {
+    "target": "local",
+    "model": "stub-local",
+    "prompts": 20,
+    "errors": 0,
+    "quality_pass_rate": 0.0,
+    "median_latency_s": 0.002,
+    "p95_latency_s": 0.003,
+    "mean_tokens_per_s": 2578.6,
+    "total_cost_usd": 0.0
+  },
+  {
+    "target": "hosted",
+    "model": "stub-hosted",
+    "prompts": 20,
+    "errors": 0,
+    "quality_pass_rate": 0.0,
+    "median_latency_s": 0.001,
+    "p95_latency_s": 0.002,
+    "mean_tokens_per_s": 4039.0,
+    "total_cost_usd": 9e-05
+  }
+]

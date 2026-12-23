@@ -1,0 +1,34 @@
+$ python -m scripts.guardrail_demo
+
+=== step-limit ===
+2026-12-23 08:36:12,763 INFO model_call {"model": "qwen2.5:7b-instruct", "messages": [{"role": "system", "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"}, {"role": "user", "content": "hi"}], "output": "not json", "prompt_tokens": 10, "completion_tokens": 5, "lat
+2026-12-23 08:36:12,764 INFO quarantined {"reason": "not valid JSON: Expecting value: line 1 column 1 (char 0)", "file": "ffab4ddd-1.json"}
+2026-12-23 08:36:12,766 INFO model_call {"model": "qwen2.5:7b-instruct", "messages": [{"role": "system", "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"}, {"role": "user", "content": "hi"}, {"role": "assistant", "content": "not json"}, {"role": "user", "content"
+2026-12-23 08:36:12,767 INFO quarantined {"reason": "not valid JSON: Expecting value: line 1 column 1 (char 0)", "file": "ffab4ddd-3.json"}
+2026-12-23 08:36:12,767 INFO step_limit_reached {"limit": 2}
+REFUSED: StepLimitExceeded: step limit of 2 reached without valid JSON
+
+=== timeout ===
+2026-12-23 08:36:13,483 INFO transient_error {"attempt": 1, "error": "APITimeoutError"}
+REFUSED: ModelUnavailable: gave up after 1 attempts: APITimeoutError
+
+=== retry ===
+2026-12-23 08:36:13,807 INFO transient_error {"attempt": 1, "error": "InternalServerError"}
+2026-12-23 08:36:13,808 INFO retry_backoff {"next_attempt": 2, "sleep_s": 0.1}
+2026-12-23 08:36:13,911 INFO transient_error {"attempt": 2, "error": "RateLimitError"}
+2026-12-23 08:36:13,911 INFO retry_backoff {"next_attempt": 3, "sleep_s": 0.2}
+2026-12-23 08:36:14,114 INFO model_call {"model": "qwen2.5:7b-instruct", "messages": [{"role": "system", "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"}, {"role": "user", "content": "hi"}], "output": "{\"answer\": \"ok\", \"confidence\": 1}", "prompt_tokens": 1
+2026-12-23 08:36:14,115 INFO validated {"step": 1}
+RESULT: {'answer': 'ok', 'confidence': 1}
+
+=== token-budget ===
+2026-12-23 08:36:14,633 INFO budget_rejected {"needed_tokens": 3300, "budget": 2000}
+REFUSED: BudgetExceeded: request needs about 3300 tokens, budget is 2000
+
+=== quarantine ===
+2026-12-23 08:36:15,134 INFO model_call {"model": "qwen2.5:7b-instruct", "messages": [{"role": "system", "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"}, {"role": "user", "content": "hi"}], "output": "{\"answer\": \"x\", \"confidence\": 7}", "prompt_tokens": 10
+2026-12-23 08:36:15,135 INFO quarantined {"reason": "schema violation: 7 is greater than the maximum of 1", "file": "6808f0fc-1.json"}
+2026-12-23 08:36:15,138 INFO model_call {"model": "qwen2.5:7b-instruct", "messages": [{"role": "system", "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"}, {"role": "user", "content": "hi"}, {"role": "assistant", "content": "{\"answer\": \"x\", \"confidence\": 7}
+2026-12-23 08:36:15,138 INFO validated {"step": 2}
+RESULT: {'answer': 'ok', 'confidence': 1}
+exit code: 0

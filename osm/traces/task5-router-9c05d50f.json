@@ -1,0 +1,60 @@
+{
+  "run_id": "9c05d50f",
+  "run_name": "task5-router",
+  "events": [
+    {
+      "ts": 1798014971.175,
+      "event": "model_call",
+      "model": "stub-local",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"
+        },
+        {
+          "role": "user",
+          "content": "What is 7 * 8?"
+        }
+      ],
+      "output": "{\"answer\": \"54\", \"confidence\": 0.2}",
+      "prompt_tokens": 10,
+      "completion_tokens": 5,
+      "latency_s": 0.032
+    },
+    {
+      "ts": 1798014971.176,
+      "event": "validated",
+      "step": 1
+    },
+    {
+      "ts": 1798014971.176,
+      "event": "route",
+      "source": "hosted",
+      "reason": "low confidence 0.2"
+    },
+    {
+      "ts": 1798014971.2,
+      "event": "model_call",
+      "model": "stub-hosted",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"
+        },
+        {
+          "role": "user",
+          "content": "What is 7 * 8?"
+        }
+      ],
+      "output": "{\"answer\": \"56\", \"confidence\": 0.95}",
+      "prompt_tokens": 10,
+      "completion_tokens": 5,
+      "latency_s": 0.003
+    },
+    {
+      "ts": 1798014971.201,
+      "event": "validated",
+      "step": 1
+    }
+  ]
+}

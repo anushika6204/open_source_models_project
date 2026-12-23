@@ -1,0 +1,21 @@
+{
+  "run_id": "e732bb3d",
+  "run_name": "task1-local",
+  "events": [
+    {
+      "ts": 1798014966.386,
+      "event": "model_call",
+      "model": "stub-local",
+      "messages": [
+        {
+          "role": "user",
+          "content": "In one sentence, what is quantisation?"
+        }
+      ],
+      "output": "Stub reply (not a model).",
+      "prompt_tokens": 10,
+      "completion_tokens": 5,
+      "latency_s": 0.026
+    }
+  ]
+}

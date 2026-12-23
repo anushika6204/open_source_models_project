@@ -1,0 +1,6 @@
+$ python -m src.step06_local_serving
+2026-12-23 08:36:06,386 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "In one sentence, what is quantisation?"}], "output": "Stub reply (not a model).", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.026}
+MODEL: stub-local
+ANSWER: Stub reply (not a model).
+LATENCY: 0.03s
+exit code: 0

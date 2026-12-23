@@ -1,0 +1,8 @@
+$ python -m src.step07_grammar_json
+2026-12-23 08:36:07,481 INFO model_call {"model": "stub-local", "messages": [{"role": "system", "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"}, {"role": "user", "content": "What is the capital of Japan?"}], "output": "Tokyo!", "prompt_tokens": 10, "completion_
+2026-12-23 08:36:07,482 INFO quarantined {"reason": "not valid JSON: Expecting value: line 1 column 1 (char 0)", "file": "4ab875dc-1.json"}
+2026-12-23 08:36:07,484 INFO model_call {"model": "stub-local", "messages": [{"role": "system", "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"}, {"role": "user", "content": "What is the capital of Japan?"}, {"role": "assistant", "content": "Tokyo!"}, {"role": "
+2026-12-23 08:36:07,485 INFO validated {"step": 2}
+GRAMMAR_BACKEND: none
+{"answer": "Tokyo", "confidence": 0.9}
+exit code: 0

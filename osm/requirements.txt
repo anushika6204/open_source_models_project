@@ -1,0 +1,4 @@
+openai==3.76.1
+jsonschema==4.26.0
+pytest==9.2.0
+reportlab==5.0.1

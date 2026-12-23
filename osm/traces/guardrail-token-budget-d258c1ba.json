@@ -1,0 +1,12 @@
+{
+  "run_id": "d258c1ba",
+  "run_name": "guardrail-token-budget",
+  "events": [
+    {
+      "ts": 1798014974.634,
+      "event": "budget_rejected",
+      "needed_tokens": 3300,
+      "budget": 2000
+    }
+  ]
+}

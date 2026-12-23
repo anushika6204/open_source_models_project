@@ -1,0 +1,5 @@
+root ::= "{" ws "\"answer\"" ws ":" ws string ws "," ws "\"confidence\"" ws ":" ws conf ws "}"
+string ::= "\"" char char* "\""
+char ::= [^"\\\x00-\x1F] | "\\" ["\\/bfnrt]
+conf ::= "0" ("." [0-9] [0-9]?)? | "1" (".0")?
+ws ::= [ \t\n]?

@@ -1,0 +1,102 @@
+[
+ {
+  "id": 1,
+  "prompt": "What is 17 + 26? Reply with the number.",
+  "expect": "\\b43\\b"
+ },
+ {
+  "id": 2,
+  "prompt": "What is 12 * 12? Reply with the number.",
+  "expect": "\\b144\\b"
+ },
+ {
+  "id": 3,
+  "prompt": "What is 100 - 37? Reply with the number.",
+  "expect": "\\b63\\b"
+ },
+ {
+  "id": 4,
+  "prompt": "What is 144 / 9? Reply with the number.",
+  "expect": "\\b16\\b"
+ },
+ {
+  "id": 5,
+  "prompt": "What is the capital of France?",
+  "expect": "\\bparis\\b"
+ },
+ {
+  "id": 6,
+  "prompt": "What is the capital of Japan?",
+  "expect": "\\btokyo\\b"
+ },
+ {
+  "id": 7,
+  "prompt": "What is the capital of Australia?",
+  "expect": "\\bcanberra\\b"
+ },
+ {
+  "id": 8,
+  "prompt": "Which planet is known as the Red Planet?",
+  "expect": "\\bmars\\b"
+ },
+ {
+  "id": 9,
+  "prompt": "What is the chemical symbol for gold?",
+  "expect": "\\bAu\\b"
+ },
+ {
+  "id": 10,
+  "prompt": "Who wrote Romeo and Juliet?",
+  "expect": "shakespeare"
+ },
+ {
+  "id": 11,
+  "prompt": "How many days are in a leap year?",
+  "expect": "\\b366\\b"
+ },
+ {
+  "id": 12,
+  "prompt": "What gas do plants absorb from the air for photosynthesis?",
+  "expect": "carbon dioxide|\\bCO2\\b"
+ },
+ {
+  "id": 13,
+  "prompt": "What is the opposite of 'hot'? One word.",
+  "expect": "\\bcold\\b"
+ },
+ {
+  "id": 14,
+  "prompt": "Spell the word 'cat' backwards.",
+  "expect": "\\btac\\b"
+ },
+ {
+  "id": 15,
+  "prompt": "Which is larger, 0.9 or 0.11? Reply with the number only.",
+  "expect": "^\\W*0\\.9\\b"
+ },
+ {
+  "id": 16,
+  "prompt": "In Python, which keyword defines a function?",
+  "expect": "\\bdef\\b"
+ },
+ {
+  "id": 17,
+  "prompt": "What does HTTP status 404 mean?",
+  "expect": "not found"
+ },
+ {
+  "id": 18,
+  "prompt": "What is the next number: 2, 4, 8, 16? Reply with the number.",
+  "expect": "\\b32\\b"
+ },
+ {
+  "id": 19,
+  "prompt": "Translate 'thank you' into Spanish.",
+  "expect": "gracias"
+ },
+ {
+  "id": 20,
+  "prompt": "How many bits are in one byte?",
+  "expect": "\\b(8|eight)\\b"
+ }
+]

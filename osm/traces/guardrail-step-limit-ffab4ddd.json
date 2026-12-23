@@ -1,0 +1,69 @@
+{
+  "run_id": "ffab4ddd",
+  "run_name": "guardrail-step-limit",
+  "events": [
+    {
+      "ts": 1798014972.764,
+      "event": "model_call",
+      "model": "qwen2.5:7b-instruct",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ],
+      "output": "not json",
+      "prompt_tokens": 10,
+      "completion_tokens": 5,
+      "latency_s": 0.026
+    },
+    {
+      "ts": 1798014972.764,
+      "event": "quarantined",
+      "reason": "not valid JSON: Expecting value: line 1 column 1 (char 0)",
+      "file": "ffab4ddd-1.json"
+    },
+    {
+      "ts": 1798014972.767,
+      "event": "model_call",
+      "model": "qwen2.5:7b-instruct",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "assistant",
+          "content": "not json"
+        },
+        {
+          "role": "user",
+          "content": "Invalid: not valid JSON: Expecting value: line 1 column 1 (char 0). Send only the corrected JSON object."
+        }
+      ],
+      "output": "not json",
+      "prompt_tokens": 10,
+      "completion_tokens": 5,
+      "latency_s": 0.002
+    },
+    {
+      "ts": 1798014972.767,
+      "event": "quarantined",
+      "reason": "not valid JSON: Expecting value: line 1 column 1 (char 0)",
+      "file": "ffab4ddd-3.json"
+    },
+    {
+      "ts": 1798014972.768,
+      "event": "step_limit_reached",
+      "limit": 2
+    }
+  ]
+}

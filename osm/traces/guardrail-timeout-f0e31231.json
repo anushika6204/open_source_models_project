@@ -1,0 +1,12 @@
+{
+  "run_id": "f0e31231",
+  "run_name": "guardrail-timeout",
+  "events": [
+    {
+      "ts": 1798014973.483,
+      "event": "transient_error",
+      "attempt": 1,
+      "error": "APITimeoutError"
+    }
+  ]
+}

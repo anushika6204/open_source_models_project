@@ -1,0 +1,66 @@
+$ python -m src.step09_benchmark
+2026-12-23 08:36:09,629 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What is 17 + 26? Reply with the number."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.026}
+2026-12-23 08:36:09,633 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What is 12 * 12? Reply with the number."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.003}
+2026-12-23 08:36:09,636 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What is 100 - 37? Reply with the number."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,639 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What is 144 / 9? Reply with the number."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,642 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What is the capital of France?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,645 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What is the capital of Japan?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,647 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What is the capital of Australia?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,649 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "Which planet is known as the Red Planet?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,651 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What is the chemical symbol for gold?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,654 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "Who wrote Romeo and Juliet?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,656 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "How many days are in a leap year?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,658 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What gas do plants absorb from the air for photosynthesis?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,661 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What is the opposite of 'hot'? One word."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,663 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "Spell the word 'cat' backwards."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,665 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "Which is larger, 0.9 or 0.11? Reply with the number only."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,667 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "In Python, which keyword defines a function?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,670 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What does HTTP status 404 mean?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,672 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "What is the next number: 2, 4, 8, 16? Reply with the number."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,675 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "Translate 'thank you' into Spanish."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,677 INFO model_call {"model": "stub-local", "messages": [{"role": "user", "content": "How many bits are in one byte?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,701 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What is 17 + 26? Reply with the number."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,703 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What is 12 * 12? Reply with the number."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,706 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What is 100 - 37? Reply with the number."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,707 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What is 144 / 9? Reply with the number."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,710 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What is the capital of France?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,711 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What is the capital of Japan?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.002}
+2026-12-23 08:36:09,713 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What is the capital of Australia?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,715 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "Which planet is known as the Red Planet?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,717 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What is the chemical symbol for gold?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,718 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "Who wrote Romeo and Juliet?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,720 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "How many days are in a leap year?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,722 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What gas do plants absorb from the air for photosynthesis?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,723 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What is the opposite of 'hot'? One word."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,725 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "Spell the word 'cat' backwards."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,727 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "Which is larger, 0.9 or 0.11? Reply with the number only."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,728 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "In Python, which keyword defines a function?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,730 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What does HTTP status 404 mean?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,731 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "What is the next number: 2, 4, 8, 16? Reply with the number."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,733 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "Translate 'thank you' into Spanish."}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+2026-12-23 08:36:09,735 INFO model_call {"model": "stub-hosted", "messages": [{"role": "user", "content": "How many bits are in one byte?"}], "output": "stub reply", "prompt_tokens": 10, "completion_tokens": 5, "latency_s": 0.001}
+[
+  {
+    "target": "local",
+    "model": "stub-local",
+    "prompts": 20,
+    "errors": 0,
+    "quality_pass_rate": 0.0,
+    "median_latency_s": 0.002,
+    "p95_latency_s": 0.003,
+    "mean_tokens_per_s": 2578.6,
+    "total_cost_usd": 0.0
+  },
+  {
+    "target": "hosted",
+    "model": "stub-hosted",
+    "prompts": 20,
+    "errors": 0,
+    "quality_pass_rate": 0.0,
+    "median_latency_s": 0.001,
+    "p95_latency_s": 0.002,
+    "mean_tokens_per_s": 4039.0,
+    "total_cost_usd": 9e-05
+  }
+]
+exit code: 0

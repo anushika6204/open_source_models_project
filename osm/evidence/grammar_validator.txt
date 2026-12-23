@@ -1,0 +1,12 @@
+INPUT: {"answer": "Tokyo", "confidence": 0.9}
+  -> Input string is valid according to the grammar.
+INPUT: {"answer":"a \"q\"","confidence":1}
+  -> Input string is valid according to the grammar.
+INPUT: Sure! {"answer": "x", "confidence": 0.5}
+  -> Input string is invalid according to the grammar.
+INPUT: {"answer": "x", "confidence": 7}
+  -> Input string is invalid according to the grammar.
+INPUT: {"answer": "", "confidence": 0.5}
+  -> Input string is invalid according to the grammar.
+INPUT: {"answer": "x"}
+  -> Input string is invalid according to the grammar.

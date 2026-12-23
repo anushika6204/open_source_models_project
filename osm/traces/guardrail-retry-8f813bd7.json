@@ -1,0 +1,54 @@
+{
+  "run_id": "8f813bd7",
+  "run_name": "guardrail-retry",
+  "events": [
+    {
+      "ts": 1798014973.808,
+      "event": "transient_error",
+      "attempt": 1,
+      "error": "InternalServerError"
+    },
+    {
+      "ts": 1798014973.808,
+      "event": "retry_backoff",
+      "next_attempt": 2,
+      "sleep_s": 0.1
+    },
+    {
+      "ts": 1798014973.911,
+      "event": "transient_error",
+      "attempt": 2,
+      "error": "RateLimitError"
+    },
+    {
+      "ts": 1798014973.911,
+      "event": "retry_backoff",
+      "next_attempt": 3,
+      "sleep_s": 0.2
+    },
+    {
+      "ts": 1798014974.114,
+      "event": "model_call",
+      "model": "qwen2.5:7b-instruct",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Reply with ONE JSON object only, no other text: {\"answer\": \"<string>\", \"confidence\": <number from 0 to 1>}"
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        }
+      ],
+      "output": "{\"answer\": \"ok\", \"confidence\": 1}",
+      "prompt_tokens": 10,
+      "completion_tokens": 5,
+      "latency_s": 0.002
+    },
+    {
+      "ts": 1798014974.115,
+      "event": "validated",
+      "step": 1
+    }
+  ]
+}
